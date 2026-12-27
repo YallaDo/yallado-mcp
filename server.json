@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.YallaDo/yallado-mcp",
+  "title": "YallaDo",
+  "description": "Search freelancers, service providers, paid tasks, and digital tools in Israel (0% commission).",
+  "version": "1.0.0",
+  "websiteUrl": "https://yallado.tech/en/ai-agents",
+  "icons": [
+    {
+      "src": "https://yallado.tech/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/YallaDo/yallado-mcp",
+    "source": "github",
+    "id": "1514014880"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://yallado.tech/api/mcp"
+    }
+  ]
+}
