@@ -1,0 +1,41 @@
+{
+  "name": "@yallado/yallado-mcp",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Official remote Streamable HTTP MCP server manifest and documentation for YallaDo — Israel's 0% commission marketplace with OAuth 2.1 read and write tools.",
+  "homepage": "https://yallado.tech/en/ai-agents",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YallaDo/yallado-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YallaDo/yallado-mcp/issues"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "streamable-http",
+    "oauth2",
+    "oauth2.1",
+    "claude",
+    "chatgpt",
+    "meta-muse",
+    "israel",
+    "marketplace",
+    "freelancers",
+    "ai-agents",
+    "yallado"
+  ],
+  "mcp": {
+    "protocolVersion": "2025-11-25",
+    "transport": "streamable-http",
+    "publicEndpoint": "https://yallado.tech/api/mcp",
+    "accountEndpoint": "https://yallado.tech/api/mcp/account",
+    "serverCard": "https://yallado.tech/.well-known/mcp/server-card.json",
+    "oauthProtectedResource": "https://yallado.tech/.well-known/oauth-protected-resource/api/mcp/account",
+    "oauthAuthorizationServer": "https://yallado.tech/.well-known/oauth-authorization-server",
+    "privacyPolicyUrl": "https://yallado.tech/en/privacy",
+    "termsUrl": "https://yallado.tech/en/terms"
+  }
+}
